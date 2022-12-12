@@ -1,0 +1,1 @@
+On your computer connect to 15981-RC wifi and go to `http://192.168.43.1:8080/dash`
